@@ -1,9 +1,9 @@
 {
   "name": "shape-of-sound-lingmu",
-  "version": "1.14.0",
+  "version": "1.14.1",
   "private": true,
   "description": "A small musical spirit dancing among the stars.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "build": "node build.cjs"
   },
